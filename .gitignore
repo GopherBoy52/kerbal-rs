@@ -1,0 +1,7 @@
+/target
+
+# Never commit anything copied out of a KSP install.
+GameData/
+*.mu
+*.dds
+ModuleManager.ConfigCache

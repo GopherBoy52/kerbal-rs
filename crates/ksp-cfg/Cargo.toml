@@ -1,0 +1,10 @@
+[package]
+name = "ksp-cfg"
+description = "Parser for KSP's ConfigNode text format (.cfg files and ModuleManager.ConfigCache)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,18 @@
+[package]
+name = "gamedata"
+description = "Finds a KSP GameData folder, loads its configs, and builds a part catalog"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+ksp-cfg.workspace = true
+rayon.workspace = true
+walkdir.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

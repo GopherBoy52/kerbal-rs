@@ -1,0 +1,20 @@
+[package]
+name = "kerbal-app"
+description = "Bevy front end: part browser"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "kerbal-app"
+path = "src/main.rs"
+
+[dependencies]
+gamedata.workspace = true
+clap.workspace = true
+bevy.workspace = true
+bevy_egui.workspace = true
+
+[lints]
+workspace = true

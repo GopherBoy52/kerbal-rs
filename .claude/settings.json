@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "defaultMode": "auto",
+    "allow": [
+      "Bash(cargo build *)", "Bash(cargo test *)", "Bash(cargo clippy *)", "Bash(cargo fmt *)", "Bash(cargo run *)",
+      "Bash(git add *)", "Bash(git commit *)", "Bash(git status *)", "Bash(git diff *)", "Bash(git log *)",
+      "PowerShell(cargo build *)", "PowerShell(cargo test *)", "PowerShell(cargo clippy *)", "PowerShell(cargo fmt *)", "PowerShell(cargo run *)",
+      "PowerShell(git add *)", "PowerShell(git commit *)", "PowerShell(git status *)", "PowerShell(git diff *)", "PowerShell(git log *)"
+    ],
+    "deny": [
+      "Edit(//c/Program Files ?x86?/Steam/steamapps/common/Kerbal Space Program/**)",
+      "Bash(rm *Kerbal Space Program*)",
+      "Bash(rmdir *Kerbal Space Program*)",
+      "Bash(mv *Kerbal Space Program*)",
+      "PowerShell(Remove-Item *Kerbal Space Program*)",
+      "PowerShell(Move-Item *Kerbal Space Program*)",
+      "PowerShell(Rename-Item *Kerbal Space Program*)",
+      "PowerShell(del *Kerbal Space Program*)",
+      "PowerShell(rm *Kerbal Space Program*)"
+    ]
+  },
+  "autoMode": {
+    "hard_deny": [
+      "$defaults",
+      "Never create, modify, move, rename or delete anything under C:\\Program Files (x86)\\Steam\\steamapps\\common\\Kerbal Space Program (the user's KSP install is read-only for this project). Reading files there is fine."
+    ]
+  }
+}
